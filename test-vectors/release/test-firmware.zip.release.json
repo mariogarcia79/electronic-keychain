@@ -1,0 +1,4 @@
+{
+  "manifest": "{\"v\":1,\"kind\":\"firmware\",\"version\":\"2.0.9\",\"versionCode\":20009,\"file\":\"test-firmware.zip\",\"size\":950,\"sha256\":\"52030966d2aa11fb434699f905867eacb8f4b08cf86951b18aa24ea9ea51e843\",\"createdAt\":\"2026-12-28T00:00:00.000Z\",\"notes\":\"prueba\"}",
+  "signature": "MEUCIQD2MU3ddAsigF_S73u2oVgRn5pi_Gh92qPyyiAUj6UrzAIgWlB-m92Z2Lbw_jNIaIkREb_qADtIc1kECpcxqDXCYUw"
+}

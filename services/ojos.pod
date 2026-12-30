@@ -1,0 +1,14 @@
+# ~/.config/containers/systemd/ojos.pod (user "deploy-personal", separate from stealthdebug)
+[Unit]
+Description=Ojos (cdn.stealthdebug.org)
+Wants=network-online.target
+After=network-online.target
+
+[Pod]
+PodName=ojos
+Network=ojos.network
+# Cloudflare (origin rule) → VPS port 8001 → the pod's nginx (8443, TLS)
+PublishPort=8001:8443
+
+[Install]
+WantedBy=default.target

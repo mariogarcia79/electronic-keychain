@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The real colours are set by the app (light or dark and the chosen accent colour) -->
+    <style name="Theme.OledLink" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#FF5C8A</item>
+        <item name="android:colorAccent">#FF5C8A</item>
+        <item name="android:colorBackground">#FAF8F6</item>
+        <item name="android:windowBackground">#FAF8F6</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,19 @@
+{
+  "inviterDhPriv": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgkx85PUxglbmtxNQ8202ytcCNiWn36xa664pPW0dOjGahRANCAARmTX3dG1bCkRJ7zo82zx0pXkHu2cV6IvM2RRhEuL5B1rLTcWX8msMB_ph2jo8DKiT6-lOEIkI-EK7Z1JCaJGCp",
+  "inviterDhPub": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEZk193RtWwpESe86PNs8dKV5B7tnFeiLzNkUYRLi-Qday03Fl_JrDAf6Ydo6PAyok-vpThCJCPhCu2dSQmiRgqQ",
+  "inviteeDhPriv": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgjONIUSj8cOiG4_mdolnYciN-Cutj2bks0AEVYuqYrAahRANCAATVfTjzRR4fyFGHeoznVsextSRZ5pdnQ-zt_ZYwLdk-GjwA0A6SLHqtRUYWjj-v5EJQUt26z5i8nOFpM6ufJrc_",
+  "inviteeDhPub": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE1X0480UeH8hRh3qM51bHsbUkWeaXZ0Ps7f2WMC3ZPho8ANAOkix6rUVGFo4_r-RCUFLdus-YvJzhaTOrnya3Pw",
+  "inviteId": "2uVa_-e3qWOgvnAYpmvLQg",
+  "coupleId": "SNOs1MFfId7DsNUs_0iWbg",
+  "giftId": "-XYc1dE61YTfcCXP5lQfMg",
+  "senderId": "B-cTF692WSZecJdqIKO71w",
+  "secret": "TXJhlIOz1g6BC25zrp3wQL1mireybMIEpvW27PHeQ9w",
+  "sharedSecretHex": "b05f258e1b0d039dd11b40e76375de6b6ed614fe44e98b4f6edb2b00ab5592a1",
+  "kEncHex": "43124075df498e97ada4b37ab89724826d05cb91fed18373f6e4f9f3f5de22ec",
+  "kMacHex": "b533bdaa116b3d771b4e3a106abcd38047ca4d08b2900bde928923050a70ab19",
+  "tagInviter": "2o5qIuRve_WCzeEXSk8W4jMrz9IpWVHol95_9D3K3Hw",
+  "tagInvitee": "8qH0W2jF0pzg3DvbMWrO1KeybPad5Fah1CKw34d83Ao",
+  "code": "425768",
+  "plaintextHex": "4f4a473120726567616c6f2064652070727565626120e299a5",
+  "envelope": "AenLKy51aQ87ZCnQMnSCFF3Y91mVKJdTvTyPgwMWinxHFYyHfcydJOG4dufj2lMybIutX-N3"
+}

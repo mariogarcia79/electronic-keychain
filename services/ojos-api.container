@@ -1,0 +1,27 @@
+[Unit]
+Description=Ojos API
+After=network-online.target
+
+[Container]
+Image=localhost/ojos-api:latest
+Pod=ojos.pod
+ContainerName=ojos-api
+EnvironmentFile=%h/.config/containers/env/ojos.env
+# Listens only inside the pod: nginx talks to it on 127.0.0.1
+Environment=DATA_DIR=/data PORT=4001 BIND_ADDRESS=127.0.0.1 TRUST_PROXY=true
+# U: the volume is chowned to the container user (node, uid 1000)
+Volume=ojos-data.volume:/data:Z,U
+ReadOnly=true
+Tmpfs=/tmp:rw,size=16m,mode=1777
+NoNewPrivileges=true
+DropCapability=ALL
+PodmanArgs=--memory=256m --pids-limit=128
+HealthCmd=node -e "fetch('http://127.0.0.1:4001/api/v1/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"
+HealthInterval=60s
+
+[Service]
+TimeoutStartSec=900
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

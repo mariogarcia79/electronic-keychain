@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Public key the app uses to verify the firmware and new versions it downloads.
+         The private key lives only on the administrator's computer (tools/release/sign-release.js).
+         If you change it, installed apps will only accept the new key once a version built with it
+         is installed by hand. -->
+    <string name="release_public_key" translatable="false">MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE213SG0uxkRsYoJ0bBreDPngdMxLqmixZ4Kt_rqZ15Bir9Rt6dy3wt-o9-ldr2MKOXXQeG70cjpTVXzBKmZRVlg</string>
+</resources>

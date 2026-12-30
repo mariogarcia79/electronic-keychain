@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#111111">
+  <title>Ojos · Administración</title>
+  <link rel="stylesheet" href="/admin/assets/admin.css">
+</head>
+<body>
+  <section id="login" class="login" hidden>
+    <form id="login-form" class="card narrow" autocomplete="on">
+      <h1>Ojos · Administración</h1>
+      <label>Contraseña
+        <input id="password" type="password" autocomplete="current-password" required maxlength="256">
+      </label>
+      <label>Código de Aegis
+        <input id="totp" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required>
+      </label>
+      <button type="submit">Entrar</button>
+      <p id="login-error" class="error" role="alert" hidden></p>
+    </form>
+  </section>
+
+  <section id="app" hidden>
+    <header class="top">
+      <strong>Ojos</strong>
+      <nav id="tabs" role="tablist">
+        <button data-tab="users" class="active" role="tab">Cuentas <span id="pending-badge" class="badge" hidden></span></button>
+        <button data-tab="couples" role="tab">Parejas</button>
+        <button data-tab="gift" role="tab">Regalo de prueba</button>
+        <button data-tab="releases" role="tab">Publicaciones</button>
+        <button data-tab="sessions" role="tab">Sesiones</button>
+        <button data-tab="audit" role="tab">Registro</button>
+      </nav>
+      <button id="logout" class="ghost small" type="button">Salir</button>
+    </header>
+    <main>
+      <div id="stats" class="stats"></div>
+      <p id="toast" class="toast" role="status" hidden></p>
+
+      <div data-panel="users">
+        <h2>Cuentas</h2>
+        <p class="hint">Las cuentas nuevas esperan tu aprobación. Una «recuperación» es alguien que ha cambiado de móvil:
+          compara con esa persona la huella que ve en su app antes de aprobar.</p>
+        <div id="users" class="list"></div>
+      </div>
+
+      <div data-panel="couples" hidden>
+        <h2>Parejas</h2>
+        <div id="couples" class="list"></div>
+      </div>
+
+      <div data-panel="gift" hidden>
+        <h2>Enviar un regalo de prueba</h2>
+        <form id="gift-form" class="card">
+          <p class="hint">Llega a la app de esa persona como un regalo normal y se ve en su llavero con la animación.
+            No va cifrado de extremo a extremo: lo firma tu navegador con la clave de publicación (no se sube a ningún sitio).</p>
+          <label>Para<select id="gift-to" required></select></label>
+          <div class="seg" id="gift-kind">
+            <button type="button" data-kind="image" class="active">Imagen</button>
+            <button type="button" data-kind="text">Texto</button>
+          </div>
+          <label id="gift-image-box">Imagen<input id="gift-image" type="file" accept="image/*"></label>
+          <div id="gift-text-box" hidden>
+            <label>Texto<input id="gift-text" maxlength="60" placeholder="Hola 👋"></label>
+            <label>Tamaño<select id="gift-size"><option value="16">Pequeño</option><option value="24" selected>Mediano</option><option value="36">Grande</option></select></label>
+          </div>
+          <label class="check"><input id="gift-dither" type="checkbox" checked> Tramado (mejor para fotos)</label>
+          <label class="check"><input id="gift-invert" type="checkbox"> Invertir</label>
+          <canvas id="gift-preview" width="128" height="64" aria-label="Vista previa en el llavero"></canvas>
+          <label>Clave de publicación (release-private.pem)<input id="gift-key" type="file" accept=".pem" required></label>
+          <button type="submit">Enviar regalo</button>
+        </form>
+      </div>
+
+      <div data-panel="releases" hidden>
+        <h2>Publicar firmware o app</h2>
+        <form id="release-form" class="card">
+          <p class="hint">Firma primero en tu ordenador: <code>node tools/release/sign-release.js sign …</code>.
+            Sube el archivo y su <code>.release.json</code>.</p>
+          <label>Archivo (ojos2_ota.zip o ojos-app.apk)<input id="release-file" type="file" required></label>
+          <label>Firma (.release.json)<input id="release-json" type="file" accept=".json,application/json" required></label>
+          <button type="submit">Publicar y avisar a todos</button>
+        </form>
+        <h2>Publicadas</h2>
+        <div id="releases" class="list"></div>
+      </div>
+
+      <div data-panel="sessions" hidden>
+        <h2>Sesiones del panel</h2>
+        <div id="sessions" class="list"></div>
+      </div>
+
+      <div data-panel="audit" hidden>
+        <h2>Registro</h2>
+        <div id="audit" class="list compact"></div>
+      </div>
+    </main>
+  </section>
+  <script src="/admin/assets/giftmaker.js"></script>
+  <script src="/admin/assets/admin.js"></script>
+</body>
+</html>

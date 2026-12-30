@@ -1,0 +1,7 @@
+[Unit]
+Description=Daily backup of the Ojos data
+
+[Service]
+Type=oneshot
+WorkingDirectory=@REPO@
+ExecStart=@REPO@/scripts/backup-data.sh

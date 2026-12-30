@@ -1,0 +1,26 @@
+[Unit]
+Description=Ojos nginx
+After=ojos-api.service
+Requires=ojos-api.service
+
+[Container]
+Image=docker.io/library/nginx:1.31.1-alpine-slim
+Pod=ojos.pod
+ContainerName=ojos-nginx
+Volume=%h/.config/containers/nginx:/etc/nginx:ro,Z
+Volume=%h/.config/containers/certs:/etc/nginx/certs:ro,Z
+ReadOnly=true
+Tmpfs=/tmp:rw,size=80m,mode=1777
+Tmpfs=/var/cache/nginx:rw,size=8m
+Tmpfs=/var/run:rw,size=1m
+NoNewPrivileges=true
+DropCapability=ALL
+AddCapability=CHOWN SETGID SETUID
+PodmanArgs=--memory=64m --pids-limit=64
+
+[Service]
+TimeoutStartSec=900
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

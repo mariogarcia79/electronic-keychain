@@ -1,0 +1,97 @@
+# =====================================================================================================
+#  Secrets: NEVER in the repository (nor on the server, except ojos.env with 600 permissions)
+# =====================================================================================================
+# Release signing key (firmware and app) and APK signing keystore
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.keystore
+*.jks
+keystore.properties
+release-private*
+secrets/
+# The test vectors use a throwaway key that only exists for the tests
+!test-vectors/release/test-release-private.pem
+
+# Environment files (admin password hash, TOTP secret...)
+.env
+.env.*
+*.env
+!server/ojos.env.example
+
+# Backups of the server data (names, public keys, encrypted gifts)
+backups/
+ojos-data-*.tar
+
+# =====================================================================================================
+#  Build outputs and release artifacts (rebuilt from the sources, published from the release machine)
+# =====================================================================================================
+*.uf2
+*.hex
+*.elf
+*.map
+*.apk
+*.aab
+*.idsig
+*.release.json
+ojos*_ota.zip
+ojos-repo.zip
+# Test vectors: fixed signed package and manifest checked by the tests
+!test-vectors/release/*.release.json
+!test-vectors/release/test-firmware.zip
+# App tests: real firmware packages used as fixtures (DFU and firmware file checks)
+!android/app/src/test/resources/*.uf2
+!android/app/src/test/resources/*.zip
+
+# Firmware: arduino-cli output
+firmware/ojos/out/
+firmware/ojos/build/
+
+# Firmware: host tests and simulator (executables without extension, built by the Makefile)
+firmware/host/*
+!firmware/host/*.*
+!firmware/host/Makefile
+!firmware/host/shim/
+*.o
+*.a
+*.raw
+
+# Android
+android/.gradle/
+android/build/
+android/build-offline/
+android/app/build/
+android/local.properties
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+*.iml
+
+# Server (Node / TypeScript)
+node_modules/
+server/dist/
+server/data/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+npm-debug.log*
+*.log
+
+# Python helpers (previews, galleries)
+__pycache__/
+*.pyc
+.venv/
+
+# =====================================================================================================
+#  Editors and operating systems
+# =====================================================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

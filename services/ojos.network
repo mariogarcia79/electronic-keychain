@@ -1,0 +1,9 @@
+[Unit]
+Description=Ojos network
+
+[Network]
+NetworkName=ojos
+Driver=bridge
+
+[Install]
+WantedBy=default.target

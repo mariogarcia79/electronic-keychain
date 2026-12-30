@@ -1,0 +1,9 @@
+# Persistent data: accounts, couples, notices, gift envelopes and releases
+[Unit]
+Description=Ojos data
+
+[Volume]
+VolumeName=ojos-data
+
+[Install]
+WantedBy=default.target

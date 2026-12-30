@@ -1,0 +1,10 @@
+{
+  "host": "cdn.stealthdebug.org",
+  "challenge": "dGVzdC1jaGFsbGVuZ2UtMDEyMzQ1Njc4OWFiY2RlZmdo",
+  "name": "Mario",
+  "userId": "AAAAAAAAAAAAAAAAAAAAAA",
+  "signPub": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEEc3SrdvLIjgSD9FBRJtWhODqjPjPmF_FYkjWzg7aDLtTKuWFeDpWN4LAxx385l2bAJPwZ8qxcvSn88GKif3wGQ",
+  "dhPub": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJg9X96gz-yaj1TAYG3xUshyjHtZibkBhNKg-Zqq8vMM4Om0jrG-7_-wBKc8cUOxgjnkSmQksiEJLQAvJoPiHUg",
+  "registerSignature": "MEYCIQDSS7IKWQASDeOrZx0AGhnrx9UDstkxKv7ZueFS2irdPwIhANKugPY7QxM8nmFhXoG7Xb_c5vLremTIHHkgD1P-yrkH",
+  "authSignature": "MEQCIBJz855Se-bIEwBP9r-ULmXVPMC4FzIiFC2ua8p8EGN7AiAnr8-GVT1JwRB2NfccI1uRZH6KiT1rNr7z7HwiHOKTIQ"
+}
